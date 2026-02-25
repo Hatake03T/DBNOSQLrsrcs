@@ -1,0 +1,54 @@
+Minutes NOSQL 2-24-2026
+
+Ideas
+
+- Marketplace
+
+Andres
+Darren
+Herbeth
+Entregas
+
+FASE 1: Análisis y Diseño
+27-28 de feb
+
+	Partes del informe:
+	1. Portada - Todos
+	2. Selección del caso de estudio* - Andres
+		- Nombre y Descripción 
+		- Justificación
+	3. Analisis de requisitos* - Andres
+		- Requisitos Funcionales
+		- Requisitos No Funcionales
+		- Volúmenes de Datos Estimados
+ 	4. Analisis Técnico sobre la solución de concurrencia - Darren
+		- Argumentación Técnica
+		- Identificación de desafíos específicos
+		- Recomendación de tipos de base de datos NoSQL con justificación
+	5. Diseño de esquemas desnormalizados - Pending 
+		- Esquema Mongo
+		- Esquema Cassandra
+	6. Analisis de Operaciones - Herbeth
+		- Estrategias de Backups
+		- Alta Disponibilidad
+		- Escalabilidad
+
+
+
+FASE 2: MongoDB
+10-11 de Abril
+
+
+Fase 3: Cassandra
+22-23 de Mayo
+
+*****************************************
+TAREA - Viernes 27
+
+Parte 1: Configuración y carga de datos - Jonathan
+Parte 2 - POC - Jonathan
+Parte 3 Evaluacion - Ricardo
+Parte 4 Analisis de datos - Tannia
+Parte 5 Analisis de optimizacion - Ricardo
+
+
